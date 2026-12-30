@@ -1,0 +1,1 @@
+import{o as e}from"./uygulama-ByzIfxo-.js";function t(t){return e(`svg`,{class:`adalar`,viewBox:`0 0 100 100`,preserveAspectRatio:`xMinYMid slice`,"aria-hidden":`true`},e(`path`,{fill:`var(--gece)`,d:`M0 0H30V100H0ZM42 0H86L42 44ZM42 56L86 100H42Z`}),e(`path`,{fill:`var(--${t})`,d:`M52 50L100 2V98Z`}))}export{t};

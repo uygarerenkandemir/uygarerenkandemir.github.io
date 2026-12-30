@@ -1,0 +1,59 @@
+.kilit {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-content: center;
+  overflow: auto;
+  padding: 24px;
+  background: #2b0a28;
+  color: #fff;
+  font: 500 1rem/1.4 Figtree, system-ui, sans-serif;
+}
+.kilit form {
+  display: grid;
+  gap: 14px;
+  width: min(300px, 100vw - 48px);
+}
+.kilit h1 {
+  margin: 0;
+  color: #fff;
+  font: 700 1.5rem/1.2 Figtree, system-ui, sans-serif;
+}
+.kilit p {
+  margin: 0;
+  color: #fff;
+}
+.kilit input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #fff;
+  border-radius: 0;
+  background: #fff;
+  color: #2b0a28;
+  font: 700 2rem/1.2 Figtree, system-ui, sans-serif;
+  letter-spacing: 0.5em;
+  text-align: center;
+}
+.kilit button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 0;
+  background: #ffbade;
+  color: #2b0a28;
+  font: 700 1.0625rem/1.2 Figtree, system-ui, sans-serif;
+  cursor: pointer;
+}
+.kilit a {
+  padding: 12px 0;
+  color: #fff;
+}
+.kilit :focus-visible {
+  outline: 3px solid #ff5a1f;
+  outline-offset: 3px;
+}
+.kilit-mesaj {
+  min-height: 1.4em;
+  font-weight: 700;
+}
